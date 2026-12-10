@@ -65,7 +65,7 @@ gestion-inventarios-sql/
 
 ### **Opción B**: Consulta directa sobre la base compilada
 
-Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.db` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
+Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.sqlite` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
 
 
 ## 📊 Principales Resultados Obtener
