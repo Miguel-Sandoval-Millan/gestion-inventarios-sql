@@ -26,3 +26,22 @@ gestion-inventarios-sql/
     ├── 01_schema_y_datos.sql               # DDL (7 tablas normalizadas) y DML (carga inicial)
     ├── 02_consultas_analiticas.sql         # 15 consultas analíticas, KPIs y clasificación ABC
     └── 03_optimizacion_triggers.sql        # Índices compuestos, particionamiento, vistas y pruebas ACID
+```
+
+## ⚙️ Requisitos del Entorno
+
+* **Motor de Base de Datos:** SQLite 3.35 o superior (soporte para `json_valid`, funciones de ventana y vistas).
+* **Cliente SQL recomendado:** DB Browser for SQLite, DBeaver, DataGrip o extensión *SQLite* en VS Code.
+* **Configuración crítica:** Es indispensable mantener activada la restricción de llaves foráneas (`PRAGMA foreign_keys = ON;`) al inicio de cada sesión.
+
+## 🚀 Instrucciones de Ejecución Paso a Paso
+
+### Opción A: Ejecución desde cero mediante scripts SQL
+
+1. Clona o descarga este repositorio en tu equipo local:
+
+   ```bash
+   git clone [https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git)
+   cd gestion-inventarios-sql
+   ```
+
