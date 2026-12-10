@@ -44,7 +44,7 @@ gestion-inventarios-sql/
 1. Clona o descarga este repositorio en tu equipo local:
 
    ```bash
-   git clone [https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git)
+   git clone https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git
    cd gestion-inventarios-sql
    ```
 
