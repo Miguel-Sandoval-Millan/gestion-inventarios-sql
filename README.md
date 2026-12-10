@@ -44,4 +44,4 @@ gestion-inventarios-sql/
    git clone [https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git)
    cd gestion-inventarios-sql
    ```
-
+qw
