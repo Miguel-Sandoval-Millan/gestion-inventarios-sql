@@ -39,7 +39,7 @@ gestion-inventarios-sql/
 ## 🚀 Instrucciones de Ejecución Paso a Paso
 
 
-### Opción A: Ejecución desde cero mediante scripts SQL
+### **Opción A**: Ejecución desde cero mediante scripts SQL
 
 1. Clona o descarga este repositorio en tu equipo local:
 
@@ -63,7 +63,7 @@ gestion-inventarios-sql/
     * **Paso 3 (Optimización y Seguridad):** Ejecuta `./sql/03_optimizacion_triggers.sql` para generar los índices compuestos, el particionamiento horizontal, las vistas analíticas y comprobar los bloqueos de `ROLLBACK` ante operaciones inválidas.
 
 
-### Opción B: Consulta directa sobre la base compilada
+### **Opción B**: Consulta directa sobre la base compilada
 
 Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.db` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
 
