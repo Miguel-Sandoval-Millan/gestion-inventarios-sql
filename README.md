@@ -1,2 +1,28 @@
-# gestion-inventarios-sql
-Sistema relacional en SQLite para gestión de inventarios, transacciones ACID y evaluación de pronósticos de demanda.
+# Sistema de Gestión de Inventarios y Pronóstico de Demanda (SQLite)
+
+Diseño, implementación y optimización de una base de datos relacional normalizada en **SQLite** orientada a la gestión operativa de inventarios, trazabilidad de movimientos, validación de integridad mediante *triggers* y transacciones **ACID**, así como el almacenamiento y evaluación comparativa de modelos de pronóstico de demanda (`ARIMA`, `SARIMA`, `XGBoost` y `Suavizado Exponencial`).
+
+---
+
+## 🎯 Objetivo del Proyecto
+Transformar datos transaccionales de almacén y series históricas de ventas en información accionable para la toma de decisiones comerciales, permitiendo:
+* Detectar alertas de reabastecimiento bajo punto de reorden y calcular lotes óptimos de compra.
+* Valuar el inventario a costo y proyectar utilidad bruta por categoría.
+* Segmentar el catálogo de productos mediante clasificación **ABC** (Principio de Pareto) utilizando funciones de ventana (`OVER`).
+* Auditar y comparar el desempeño predictivo (`MAE`, `RMSE`, `MAPE` y $R^2$) de distintos algoritmos de pronóstico frente a la demanda real.
+
+---
+
+## 🗂️ Estructura del Repositorio
+
+```text
+gestion-inventarios-sql/
+├── README.md                               # Documentación técnica y guía de reproducción
+├── docs/
+│   └── Documento_Teorico_Inventarios.pdf   # Marco teórico, diagrama E-R, reglas de negocio y análisis
+├── data/
+│   └── inventarios_demanda.db              # Base de datos SQLite compilada y lista para consultar
+└── sql/
+    ├── 01_schema_y_datos.sql               # DDL (7 tablas normalizadas) y DML (carga inicial)
+    ├── 02_consultas_analiticas.sql         # 15 consultas analíticas, KPIs y clasificación ABC
+    └── 03_optimizacion_triggers.sql        # Índices compuestos, particionamiento, vistas y pruebas ACID
