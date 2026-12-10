@@ -23,7 +23,7 @@ gestion-inventarios-sql/
 ├── data/
 │   └── inventarios_demanda.db              # Base de datos SQLite compilada y lista para consultar
 └── sql/
-    ├── 01_schema_y_datos.sql               # DDL (7 tablas normalizadas) y DML (carga inicial)
+    ├── 01_esquema_y_datos.sql               # DDL (7 tablas normalizadas) y DML (carga inicial)
     ├── 02_consultas_analiticas.sql         # 15 consultas analíticas, KPIs y clasificación ABC
     └── 03_optimizacion_triggers.sql        # Índices compuestos, particionamiento, vistas y pruebas ACID
 ```
