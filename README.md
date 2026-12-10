@@ -38,6 +38,7 @@ gestion-inventarios-sql/
 
 ## 🚀 Instrucciones de Ejecución Paso a Paso
 
+
 ### Opción A: Ejecución desde cero mediante scripts SQL
 
 1. Clona o descarga este repositorio en tu equipo local:
@@ -66,11 +67,13 @@ gestion-inventarios-sql/
 
 Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.db` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
 
+
 ## 📊 Principales Resultados Obtener
 
 * **Valuación del Inventario:** Se gestionaron 8 SKUs (410 unidades físicas) con un valor total a costo de **$273,365.00 MXN**, identificando 4 productos críticos por debajo de su punto de reorden.
 * **Desempeño Predictivo:** El modelo `XGBoost_Demanda` obtuvo la mayor precisión en el horizonte evaluado con un **MAPE de 3.8%** y un coeficiente $R^2$ de **0.949**, superando a `SARIMA_Estacional` (MAPE 4.9%) y `ARIMA_Base` (MAPE 8.1%).
 * **Integridad y Rendimiento:** La implementación de índices compuestos redujo los escaneos completos de tabla (`USING INDEX` verificado con `EXPLAIN QUERY PLAN`), y los *triggers* `BEFORE INSERT` bloquearon exitosamente ventas sin stock suficiente y pronósticos con fechas inválidas.
+
 
 ## 👤 Autor
 
