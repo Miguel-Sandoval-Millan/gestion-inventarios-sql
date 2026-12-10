@@ -19,7 +19,7 @@ Transformar datos transaccionales de almacén y series históricas de ventas en 
 gestion-inventarios-sql/
 ├── README.md                               # Documentación técnica y guía de reproducción
 ├── docs/
-│   └── Documento_Teorico_Inventarios.pdf   # Marco teórico, diagrama E-R, reglas de negocio y análisis
+│   └── Documento_Teorico.pdf               # Marco teórico, diagrama E-R, reglas de negocio y análisis
 ├── data/
 │   └── inventarios_demanda.db              # Base de datos SQLite compilada y lista para consultar
 └── sql/
