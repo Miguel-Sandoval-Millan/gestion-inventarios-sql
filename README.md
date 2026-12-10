@@ -44,4 +44,15 @@ gestion-inventarios-sql/
    git clone [https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git](https://github.com/Miguel-Sandoval-Millan/gestion-inventarios-sql.git)
    cd gestion-inventarios-sql
    ```
-qw
+
+2. Abre tu cliente de SQLite (o la terminal con sqlite3) y crea una nueva base de datos vacía:
+
+   ```bash
+   sqlite3 data/nueva_base.db
+   ```
+
+3. Ejecuta los siguientes scripts
+
+    * **Paso 1 (Estructura y Datos):** Ejecuta `./sql/01_schema_y_datos.sql` para crear las 7 tablas (`PROVEEDORES`, `PRODUCTOS`, `MOVIMIENTOS_INVENTARIO`, `HISTORICO_DEMANDA`, `MODELOS_PREDICTIVOS`, `PRONOSTICOS_DEMANDA`, `METRICAS_MODELOS`) e insertar los registros base.
+    * **Paso 2 (Analítica):** Ejecuta `./sql/02_consultas_analiticas.sql` para obtener los 15 reportes operativos y financieros.
+    * **Paso 3 (Optimización y Seguridad):** Ejecuta `./sql/03_optimizacion_triggers.sql` para generar los índices compuestos, el particionamiento horizontal (`2025-2026`), las vistas analíticas y comprobar los bloqueos de `ROLLBACK` ante operaciones inválidas.
