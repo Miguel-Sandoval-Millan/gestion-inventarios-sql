@@ -28,11 +28,13 @@ gestion-inventarios-sql/
     └── 03_optimizacion_triggers.sql        # Índices compuestos, particionamiento, vistas y pruebas ACID
 ```
 
+
 ## ⚙️ Requisitos del Entorno
 
 * **Motor de Base de Datos:** SQLite 3.35 o superior (soporte para `json_valid`, funciones de ventana y vistas).
 * **Cliente SQL recomendado:** DB Browser for SQLite, DBeaver, DataGrip o extensión *SQLite* en VS Code.
 * **Configuración crítica:** Es indispensable mantener activada la restricción de llaves foráneas (`PRAGMA foreign_keys = ON;`) al inicio de cada sesión.
+
 
 ## 🚀 Instrucciones de Ejecución Paso a Paso
 
@@ -58,3 +60,18 @@ gestion-inventarios-sql/
     * **Paso 2 (Analítica):** Ejecuta `./sql/02_consultas_analiticas.sql` para obtener los 15 reportes operativos y financieros.
     
     * **Paso 3 (Optimización y Seguridad):** Ejecuta `./sql/03_optimizacion_triggers.sql` para generar los índices compuestos, el particionamiento horizontal, las vistas analíticas y comprobar los bloqueos de `ROLLBACK` ante operaciones inválidas.
+
+
+### Opción B: Consulta directa sobre la base compilada
+
+Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.db` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
+
+## 📊 Principales Resultados Obtener
+
+* **Valuación del Inventario:** Se gestionaron 8 SKUs (410 unidades físicas) con un valor total a costo de **$273,365.00 MXN**, identificando 4 productos críticos por debajo de su punto de reorden.
+* **Desempeño Predictivo:** El modelo `XGBoost_Demanda` obtuvo la mayor precisión en el horizonte evaluado con un **MAPE de 3.8%** y un coeficiente $R^2$ de **0.949**, superando a `SARIMA_Estacional` (MAPE 4.9%) y `ARIMA_Base` (MAPE 8.1%).
+* **Integridad y Rendimiento:** La implementación de índices compuestos redujo los escaneos completos de tabla (`USING INDEX` verificado con `EXPLAIN QUERY PLAN`), y los *triggers* `BEFORE INSERT` bloquearon exitosamente ventas sin stock suficiente y pronósticos con fechas inválidas.
+
+## 👤 Autor
+
+**Miguel Sandoval Millán** — Estudiante de Actuaría y Ciencia de Datos.
