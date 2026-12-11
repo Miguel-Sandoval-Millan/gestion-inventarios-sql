@@ -21,9 +21,9 @@ gestion-inventarios-sql/
 ├── docs/
 │   └── Documento_Teorico.pdf               # Marco teórico, diagrama E-R, reglas de negocio y análisis
 ├── data/
-│   └── inventarios_demanda.db              # Base de datos SQLite compilada y lista para consultar
+│   └── inventarios_demanda.sqlite          # Base de datos SQLite compilada y lista para consultar
 └── sql/
-    ├── 01_esquema_y_datos.sql               # DDL (7 tablas normalizadas) y DML (carga inicial)
+    ├── 01_esquema_y_datos.sql              # DDL (7 tablas normalizadas) y DML (carga inicial)
     ├── 02_consultas_analiticas.sql         # 15 consultas analíticas, KPIs y clasificación ABC
     └── 03_optimizacion_triggers.sql        # Índices compuestos, particionamiento, vistas y pruebas ACID
 ```
@@ -68,7 +68,7 @@ gestion-inventarios-sql/
 Si deseas inspeccionar directamente los resultados sin recompilar, abre el archivo `./data/inventarios_demanda.sqlite` en **DB Browser for SQLite** o **DBeaver** y consulta las vistas `VW_ALERTAS_INVENTARIO`, `VW_RENDIMIENTO_MODELOS` o `VW_HISTORICO_PARTICIONADO`.
 
 
-## 📊 Principales Resultados Obtener
+## 📊 Principales Resultados Obtenidos
 
 * **Valuación del Inventario:** Se gestionaron 8 SKUs (410 unidades físicas) con un valor total a costo de **$273,365.00 MXN**, identificando 4 productos críticos por debajo de su punto de reorden.
 * **Desempeño Predictivo:** El modelo `XGBoost_Demanda` obtuvo la mayor precisión en el horizonte evaluado con un **MAPE de 3.8%** y un coeficiente $R^2$ de **0.949**, superando a `SARIMA_Estacional` (MAPE 4.9%) y `ARIMA_Base` (MAPE 8.1%).
